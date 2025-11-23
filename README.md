@@ -1,2 +1,2 @@
 # Ola-Inukan-Tech-
-Start-up tech and aspiring to be an beatable expertee in tech 
+Start-up tech field and aspiring to be an unbeatable expertee in tech field 
